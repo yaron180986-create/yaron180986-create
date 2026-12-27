@@ -10,8 +10,6 @@ When an AI model says "done", it is telling me what it believes. I want to know 
 
 **GENESIS** looks at the evidence behind AI-written code and says what it does and does not show. The working version is private and still in the lab. A small [public demo](https://www.aicodesafety.com/) shows the basic idea.
 
-**Music tools for Ableton Live.** I also make music, and I'm building a creative partner for it. I make the sound and choose the direction. It writes rhythms, melodies and movement around that sound. This one is private too.
-
 ## How I work
 
 - I approve the exact wording of a job before it starts. If the wording changes, I approve it again.
