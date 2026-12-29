@@ -1,8 +1,8 @@
-<p><img src="https://raw.githubusercontent.com/yaron180986-create/yaron180986-create/main/header.svg" alt="Yaron Avital. AI models research, build and check. I decide what goes in. A person fits the last block into a wall." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/yaron180986-create/yaron180986-create/main/header.svg" alt="Yaron Avital. AI models research, build and check. I decide what goes live. A person fits the last block into a wall." width="100%"></p>
 
 ### "Tomorrow's biggest mistake is software that works perfectly and doesn't do what we meant."
 
-I build software with AI models from different companies. Several of them research. In the current setup two of them build, and each one examines what the other built. I choose which models fill which roles, and I decide what gets merged.
+I build software with AI models from different companies. Several of them research. In the current setup two of them build, and each one examines what the other built. I choose which models fill which roles, I set the conditions for merging, and I decide what goes live.
 
 When an AI model says "done", it is telling me what it believes. I want to know what ran, on which version, and what nobody checked.
 
@@ -14,7 +14,7 @@ I designed it so that it is not tied to one AI company or ecosystem. The roles s
 
 Inside a job the agents pass work to each other directly, without someone carrying messages between them. The researchers answer separately, challenge each other, and what they cannot settle stays written in the conclusion. The next goal is a system that recommends the best model for each role from measured results.
 
-It works as one connected chain. One request goes in, and one of the models takes it through research, building and a check by a model from another company, up to a pull request, a proposed change waiting for my decision. On 27 December 2026, two small changes to its own code went that way in a row, and I merged both. The second took 18 minutes from the request to the pull request. That includes the wait for my approval, but not the preparation of the job.
+It works as one connected chain. One request goes in, and one of the models takes it through research, building and a check by a model from another company, up to a pull request, a proposed change to the code. On 27 December 2026, two small changes to its own code went that way in a row, and I merged both. The second took 18 minutes from the request to the pull request. That includes the wait for my approval, but not the preparation of the job.
 
 **GENESIS** looks at the evidence behind AI-written code and says what it does and does not show. The working version is private and still in the lab. A small [public demo](https://www.aicodesafety.com/) shows the basic idea.
 
