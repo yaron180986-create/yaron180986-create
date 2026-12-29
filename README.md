@@ -27,4 +27,4 @@ It works as one connected chain. One request goes in, and one of the models take
 
 ## Get in touch
 
-If you work with AI-written code and care about what was really checked, write to [netit@genesis-verifier.com](mailto:netit@genesis-verifier.com).
+If you work with AI-written code and care about what was really checked, write to [hello@nobrokenai.com](mailto:hello@nobrokenai.com).
