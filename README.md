@@ -8,7 +8,7 @@ When an AI model says "done", it is telling me what it believes. I want to know 
 
 ## What I'm building
 
-**[Net.It.AI](https://github.com/Net-It-AI)** is the team itself: models from different companies that research, build and review software together, with a person in charge. It is in private development, and I am its first user.
+**[NoBroken AI](https://github.com/NoBroken-AI)** is the team itself: models from different companies that research, build and review software together, with a person in charge. It is in private development, and I am its first user.
 
 I designed it so that it is not tied to one AI company or ecosystem. The roles stay the same, and the models that fill them can change. Agents from four separate environments take part today, and the two builders have already traded places as builder and reviewer. Working with two builders is my choice for now, not a limit of the design. More can join when I choose, once each one is connected.
 
